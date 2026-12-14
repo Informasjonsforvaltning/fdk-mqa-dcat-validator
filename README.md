@@ -10,7 +10,7 @@ specific context on this application, see the **Metadata Quality** subsystem sec
 
 ## Requirements
 
-- Java 21
+- Java 25
 - Maven
 - Docker
 

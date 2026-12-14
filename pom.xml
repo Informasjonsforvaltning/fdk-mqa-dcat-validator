@@ -14,7 +14,7 @@
     <parent>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-parent</artifactId>
-      <version>4.1.1</version>
+      <version>4.2.0</version>
       <relativePath/>
     </parent>
 
@@ -28,7 +28,8 @@
 
     <properties>
         <!--standard properties-->
-        <java.release>21</java.release>
+        <java.release>25</java.release>
+        <java.version>${java.release}</java.version>
         <java.encoding>UTF-8</java.encoding>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -37,17 +38,11 @@
         <maven.exec.skip>false</maven.exec.skip>
         <!--end standard properties-->
 
-        <kotlin.version>2.4.20</kotlin.version>
+        <kotlin.version>2.4.21</kotlin.version>
         <jena.version>6.2.0</jena.version>
         <avro.version>1.12.1</avro.version>
         <confluent.version>8.2.1</confluent.version>
         <httpcore5.version>5.4.3</httpcore5.version>
-
-        <!-- Overrides Spring Boot 4.1.1 (11.0.24): CVE-2026-65182, CVE-2026-65905, CVE-2026-68525 -->
-        <tomcat.version>11.0.25</tomcat.version>
-        <!-- Overrides Spring Boot 4.1.1 (2.21.5 / 3.1.5): CVE-2026-68497 -->
-        <jackson-2-bom.version>2.21.6</jackson-2-bom.version>
-        <jackson-bom.version>3.1.6</jackson-bom.version>
     </properties>
 
     <dependencies>
